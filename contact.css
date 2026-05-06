@@ -1,0 +1,448 @@
+/* HERO */
+
+.contact-hero{
+    height:75vh;
+    background:url('./static/images/TJS03132-Enhanced-NR.jpg') center/cover;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.contact-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        rgba(0,0,0,.72),
+        rgba(0,0,0,.6)
+    );
+}
+
+.contact-hero-content{
+    position:relative;
+    z-index:2;
+    max-width:850px;
+    padding:20px;
+}
+
+.contact-tag{
+    color:var(--teal);
+    letter-spacing:4px;
+    text-transform:uppercase;
+    font-size:12px;
+    font-weight:600;
+}
+
+.contact-hero h1{
+    color:white;
+    font-size:76px;
+    margin:25px 0;
+    line-height:1.1;
+    font-weight:800;
+}
+
+.contact-hero h1 span{
+    color:var(--teal);
+}
+
+.contact-hero p{
+    color:rgba(255,255,255,.76);
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    padding:120px 60px;
+    background:#f7fbfd;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:start;
+}
+
+.section-tag{
+    color:var(--teal);
+    letter-spacing:4px;
+    text-transform:uppercase;
+    font-size:12px;
+    font-weight:600;
+}
+
+.contact-info h2,
+.map-top h2,
+.experience-content h2{
+    font-size:56px;
+    color:var(--ocean);
+    margin:25px 0;
+    line-height:1.2;
+    font-weight:800;
+}
+
+.contact-info h2 span,
+.map-top h2 span,
+.experience-content h2 span{
+    color:var(--teal);
+}
+
+.contact-info p{
+    color:#666;
+    line-height:2;
+    margin-bottom:40px;
+}
+
+.contact-cards{
+    display:grid;
+    gap:20px;
+}
+
+.contact-card{
+    background:white;
+    border-radius:24px;
+    padding:28px;
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+    transition:.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-6px);
+}
+
+.contact-icon{
+    width:65px;
+    height:65px;
+    border-radius:18px;
+    background:#eef9fa;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    flex-shrink:0;
+}
+
+.contact-card h4{
+    color:var(--ocean);
+    margin-bottom:8px;
+    font-size:22px;
+}
+
+.contact-card p{
+    margin:0;
+}
+
+/* FORM */
+
+.contact-form-box{
+    background:white;
+    padding:45px;
+    border-radius:32px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.form-top span{
+    color:var(--teal);
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.form-top h3{
+    color:var(--ocean);
+    font-size:42px;
+    margin:15px 0 35px;
+}
+
+.contact-form{
+    display:grid;
+    gap:20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    border:none;
+    background:#f4f9fb;
+    padding:18px 22px;
+    border-radius:18px;
+    font-family:'Poppins',sans-serif;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.form-group textarea{
+    height:160px;
+    resize:none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    background:white;
+    box-shadow:0 0 0 2px rgba(0,168,168,.2);
+}
+
+.contact-btn,
+.contact-outline-btn{
+    padding:16px 34px;
+    border-radius:50px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    font-family:'Poppins',sans-serif;
+}
+
+.contact-btn{
+    border:none;
+    background:var(--teal);
+    color:white;
+}
+
+.contact-outline-btn{
+    border:1px solid rgba(255,255,255,.3);
+    background:transparent;
+    color:white;
+}
+
+.contact-btn:hover,
+.contact-outline-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* EXPERIENCE */
+
+.contact-experience{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    background:white;
+}
+
+.experience-image{
+    height:100%;
+}
+
+.experience-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.experience-content{
+    padding:90px;
+}
+
+.experience-content p{
+    color:#666;
+    line-height:2;
+    margin-bottom:40px;
+}
+
+.experience-features{
+    display:grid;
+    gap:25px;
+}
+
+.experience-feature{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.experience-feature span{
+    font-size:35px;
+}
+
+.experience-feature h4{
+    color:var(--ocean);
+    margin-bottom:8px;
+    font-size:22px;
+}
+
+.experience-feature p{
+    margin:0;
+}
+
+/* MAP */
+
+.map-section{
+    padding:120px 60px;
+    background:#07141d;
+}
+
+.map-top{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.map-box{
+    border-radius:30px;
+    overflow:hidden;
+    height:500px;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+
+.map-box iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* CTA */
+
+.contact-cta{
+    position:relative;
+    padding:150px 20px;
+    background:url('./static/images/TJS02833-Enhanced-NR (1).jpg') center/cover;
+    text-align:center;
+}
+
+.contact-cta-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.72);
+}
+
+.contact-cta-content{
+    position:relative;
+    z-index:2;
+    max-width:850px;
+    margin:auto;
+}
+
+.contact-cta-content span{
+    color:var(--teal);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.contact-cta-content h2{
+    color:white;
+    font-size:64px;
+    margin:25px 0;
+    line-height:1.2;
+    font-weight:800;
+}
+
+.contact-cta-content p{
+    color:rgba(255,255,255,.76);
+    line-height:1.9;
+    margin-bottom:40px;
+}
+
+.contact-cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:991px){
+
+    .contact-container,
+    .contact-experience{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-hero h1,
+    .contact-cta-content h2{
+        font-size:42px;
+    }
+
+    .contact-info h2,
+    .map-top h2,
+    .experience-content h2{
+        font-size:36px;
+    }
+
+    .contact-section,
+    .map-section{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .contact-form-box{
+        padding:30px 22px;
+    }
+
+    .form-top h3{
+        font-size:32px;
+    }
+
+    .experience-content{
+        padding:50px 20px;
+    }
+
+    .contact-cta-buttons{
+        flex-direction:column;
+    }
+
+    .map-box{
+        height:350px;
+    }
+
+}
+/* SCROLL ANIMATION */
+
+.contact-hero-content,
+.contact-info,
+.contact-form-box,
+.contact-card,
+.experience-image,
+.experience-content,
+.experience-feature,
+.map-top,
+.map-box,
+.contact-cta-content,
+.footer-grid > div {
+    opacity: 0;
+    transform: translateY(70px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+    will-change: transform, opacity;
+}
+
+.scrolled {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* STAGGER EFFECT */
+
+.contact-card:nth-child(1),
+.experience-feature:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.contact-card:nth-child(2),
+.experience-feature:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.contact-card:nth-child(3),
+.experience-feature:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.contact-card:nth-child(4) {
+    transition-delay: 0.4s;
+}
